@@ -1,0 +1,2 @@
+
+Python est un langage de programmation haut niveau, interprété et polyvalent, conçu pour être simple, lisible et efficace. Il est largement utilisé pour le développement web, l'analyse de données, l'intelligence artificielle, l'automatisation et bien plus, grâce à sa syntaxe claire et sa vaste bibliothèque standard.
